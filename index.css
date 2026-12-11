@@ -46,13 +46,3 @@ body {
   padding: 5px 12px;
   color: hsl(216, 15%, 48%);
 }
-
-.attribution {
-  font-size: 0.6875rem;
-  text-align: center;
-  margin-top: 160px;
-}
-
-.attribution a {
-  color: hsl(228, 45%, 44%);
-}
