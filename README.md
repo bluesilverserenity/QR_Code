@@ -20,7 +20,7 @@ This is a learning project, it presents a QR code component.
 
 ### Screenshot
 
-![img](./images/Serenity%20Media%20QR%20code%20component.png)
+![img](images/Serenity_QR Code Component.png)
 
 ## My process
 
@@ -54,4 +54,5 @@ I learnt what border-box actually does and I also deepened my knowledge in the d
 I thank God for His wisdom and understanding that He gave to me
 
 Shout out to Frontend Mentor for this wonderful platform to grow in, the given draft helped me alot
+
 # QR_Code
