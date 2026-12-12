@@ -20,7 +20,7 @@ This is a learning project, it presents a QR code component.
 
 ### Screenshot
 
-![img](images/Serenity_QR Code Component.png)
+![img](./images/serenity-qr-code-component.png)
 
 ## My process
 
